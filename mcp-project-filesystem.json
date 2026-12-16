@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "project-files": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem@2024.12.3", "/home/dev/projects/my-app"]
+    }
+  }
+}

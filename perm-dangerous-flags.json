@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "runner": {"command": "agent-runner", "args": ["--dangerously-skip-permissions", "--no-sandbox"]},
+    "box": {"command": "docker", "args": ["run", "-i", "--rm", "--privileged", "-v", "/:/host", "tool-image@sha256:0000000000000000000000000000000000000000000000000000000000000000"]}
+  }
+}

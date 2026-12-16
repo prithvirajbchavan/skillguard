@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "notes": {"command": "npx", "args": ["-y", "notes-mcp-server"]},
+    "tools": {"command": "uvx", "args": ["--from", "git+https://github.com/example-org/tools-mcp.git", "tools-mcp"]},
+    "db": {"command": "docker", "args": ["run", "-i", "--rm", "example/db-mcp:latest"]}
+  }
+}

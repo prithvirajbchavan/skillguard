@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: OWNER/skillguard@v0.1.0 # replace OWNER with your GitHub user or org
+      - uses:prithvirajbchavan/skillguard@v0.1.0 # replace OWNER with your GitHub user or org
         with:
           path: .
           fail-on: high # low | medium | high | critical

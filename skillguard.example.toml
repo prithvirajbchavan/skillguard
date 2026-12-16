@@ -1,0 +1,25 @@
+# Copy to skillguard.toml (in the folder you run skillguard from) or pass --config.
+
+[weights]            # points per finding, before diminishing returns
+info = 0
+low = 2
+medium = 6
+high = 15
+critical = 35
+
+[scoring]
+decay = 0.5          # the n-th hit of the same rule counts weight * decay^(n-1)
+scale = 40           # score = 100 * (1 - exp(-raw / scale))
+review_score = 20    # score >= this  -> REVIEW
+block_score = 60     # score >= this  -> BLOCK
+
+[rules]
+disable = []                         # e.g. ["SG-META-002"]
+[rules.severity]                     # per-rule severity overrides
+# "SG-NET-002" = "medium"
+
+[ignore]
+paths = []                           # glob patterns of finding paths to drop, e.g. ["docs/*"]
+
+[network]
+allow_domains = []                   # hosts that are always considered declared, e.g. ["api.mycompany.com"]

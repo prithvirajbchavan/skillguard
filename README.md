@@ -4,7 +4,7 @@
 
 **A free, offline security scanner for AI agent skills (`SKILL.md` folders) and MCP server configs.** Drop a skill in, get a 0–100 risk score and plain-English reasons, before you install it.
 
-[![CI](https://github.com/OWNER/skillguard/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/skillguard/actions/workflows/ci.yml)
+[![CI](https://github.com/prithvirajbchavan/skillguard/actions/workflows/ci.yml/badge.svg)](https://github.com/prithvirajbchavan/skillguard/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0E6F66.svg)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-0E6F66.svg)
 
@@ -23,7 +23,7 @@ Agent skills and MCP servers are code and instructions you let an AI run with yo
 ### 1. Web app (no install needed if someone hosts it)
 
 ```bash
-git clone https://github.com/OWNER/skillguard && cd skillguard
+git clone https://github.com/prithvirajbchavan/skillguard && cd skillguard
 pip install -r requirements.txt
 streamlit run app/streamlit_app.py
 ```
@@ -66,7 +66,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: OWNER/skillguard@v0.1.0
+      - uses: prithvirajbchavan/skillguard@v0.1.0
         with:
           path: .
           fail-on: high

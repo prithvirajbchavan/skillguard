@@ -1,6 +1,0 @@
-# For `pip install -r requirements.txt` (local run, Streamlit Community Cloud, Hugging Face Spaces).
-# Compatible ranges; tested with streamlit 1.40.0 and 1.68.0, PyYAML 6.0, rich 14.
-# The app adds ./src to sys.path itself, so the package does not need to be installed.
-PyYAML>=6.0,<7
-streamlit>=1.40,<2
-rich>=13,<15

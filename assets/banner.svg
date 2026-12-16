@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="skillguard: check an AI skill before you trust it">
+  <rect width="1280" height="320" rx="24" fill="#0F2A27"/>
+  <g transform="translate(88 92) scale(2.2)">
+    <path d="M32 4 55 12v18c0 14-9.5 25-23 30C18.500 55 9 44 9 30V12z" fill="#0E6F66"/>
+    <path d="M32 4 55 12v18c0 14-9.500 25-23 30z" fill="#0A5750"/>
+    <path d="M21 31.500 29 39.500 44 23" fill="none" stroke="#E6EDE8" stroke-width="5.500" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="47" cy="47" r="8" fill="#F4A62A"/>
+    <path d="M47 42.500v5.500M47 51v.5" stroke="#0F2A27" stroke-width="2.600" stroke-linecap="round"/>
+  </g>
+  <text x="270" y="148" font-family="Bitter, Georgia, 'Times New Roman', serif" font-size="82" font-weight="700" fill="#E6EDE8">skillguard</text>
+  <text x="272" y="205" font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30" fill="#E6EDE8" opacity="0.85">Check an AI skill before you trust it.</text>
+  <text x="272" y="248" font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" fill="#F4A62A">Free · offline · open source · static analysis only</text>
+</svg>

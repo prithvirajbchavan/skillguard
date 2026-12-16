@@ -61,7 +61,7 @@ def to_sarif_dict(result: ScanResult) -> dict[str, Any]:
                     "driver": {
                         "name": "skillguard",
                         "version": result.version,
-                        "informationUri": "https://github.com/OWNER/skillguard",
+                        "informationUri": "https://github.com/prithvirajbchavan/skillguard",
                         "rules": [
                             {
                                 "id": r.id,

@@ -1,0 +1,25 @@
+# Copy this file to .github/workflows/skillguard.yml in YOUR repository.
+# It scans every skill folder and MCP config on each pull request, shows findings in
+# Security > Code scanning, and fails the check when something at/above `fail-on` is found.
+name: skillguard
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  security-events: write # needed to upload SARIF
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: OWNER/skillguard@v0.1.0 # replace OWNER with your GitHub user or org
+        with:
+          path: .
+          fail-on: high # low | medium | high | critical
+          # fail-on-review: "true"   # also fail on a REVIEW verdict
+          # config: skillguard.toml

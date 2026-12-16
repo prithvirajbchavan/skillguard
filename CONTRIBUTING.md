@@ -5,7 +5,7 @@ Thanks for helping! Small, focused pull requests with tests are easiest to revie
 ## Setup
 
 ```bash
-git clone https://github.com/OWNER/skillguard && cd skillguard
+git clone https://github.com/prithvirajbchavan/skillguard && cd skillguard
 python -m venv .venv && source .venv/bin/activate     # Python 3.11+
 pip install -e ".[dev,web]"
 pytest && ruff check . && ruff format --check .
